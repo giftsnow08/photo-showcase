@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Character encoding - MUST be first -->
+    <meta charset="UTF-8">
+
+    <!-- Viewport for responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Meta description for search engines -->
+    <meta name="description"
+        content="A collection of beautiful nature photography and video showcasing landscapes and wildlife.">
+
+    <!-- Page title (shown in browser tab) -->
+    <title>Nature Gallery - Photography Collection</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        /* Header / Site branding */
+        header {
+            background: #fff;
+            padding: 2rem;
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 2rem;
+        }
+
+        .site-title {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .site-subtitle {
+            font-size: 16px;
+            color: #666;
+        }
+
+        /* Main content */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Section heading */
+        h1 {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin: 2rem 0 1.5rem 0;
+            color: #333;
+        }
+
+        /* Image gallery grid */
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        /* Individual image container */
+        .image-item {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        .image-item:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Image styling */
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        /* Figure: Container for images with captions */
+        figure {
+            margin: 0;
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        figure:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Figcaption: Caption for figure -->
+    figcaption {
+      padding: 1rem;
+      background: #f9f9f9;
+      border-top: 1px solid #eee;
+    }
+    
+    figcaption .caption-title {
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 0.25rem;
+    }
+    
+    figcaption .caption-description {
+      font-size: 14px;
+      color: #666;
+    }
+    
+    /* Video section */
+        .video-section {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .video-container {
+            margin-top: 1.5rem;
+        }
+
+        /* Video element */
+        video {
+            width: 100%;
+            height: auto;
+            max-width: 800px;
+            border-radius: 6px;
+            background: #000;
+        }
+
+        .video-description {
+            font-size: 14px;
+            color: #666;
+            margin-top: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #fff;
+            padding: 2rem;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            margin-top: 2rem;
+        }
+
+        /* Accessibility improvements */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- PAGE HEADER: Site branding -->
+    <header>
+        <h1 class="site-title">Nature Gallery</h1>
+        <p class="site-subtitle">A collection of beautiful photography</p>
+    </header>
+
+    <!-- MAIN CONTENT: Primary page content -->
+    <main>
+        <!-- Gallery section heading -->
+        <h1>Photography Collection</h1>
+
+        <!-- IMAGE GALLERY: Grid of images -->
+        <div class="image-gallery">
+
+            <!-- IMAGE 1: Simple image with alt text, width, and height -->
+            <div class="image-item">
+                <!-- IMG: Image element -->
+                <!-- src: Path to image file (can be local or URL) -->
+                <!-- alt: Describes what the image shows (for screen readers and when image fails to load) -->
+                <!-- width, height: Reserve layout space (prevents jumping when image loads) -->
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop"
+                    alt="Snow-covered mountain peaks with clear blue sky in the background" width="400" height="300">
+            </div>
+
+            <!-- IMAGE 2: Another simple image -->
+            <div class="image-item">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop"
+                    alt="Portrait of a person with natural lighting and blurred outdoor background" width="400"
+                    height="300">
+            </div>
+
+            <!-- IMAGE 3: Decorative image with empty alt text -->
+            <!-- alt="" tells screen readers to skip this image (it's purely decorative) -->
+            <!-- IMPORTANT: Always include alt attribute - leaving it off is different -->
+            <div class="image-item">
+                <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=400&h=300&fit=crop" alt=""
+                    width="400" height="300">
+            </div>
+
+            <!-- IMAGE 4: With figure and figcaption -->
+            <!-- FIGURE: Container for images with captions -->
+            <!-- Creates a relationship between image and caption -->
+            <figure>
+                <!-- IMG: Image inside figure -->
+                <!-- alt: Describes the image content -->
+                <!-- width, height: Reserve layout space -->
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop"
+                    alt="Majestic mountain landscape with snow and clouds" width="400" height="300">
+                <!-- FIGCAPTION: Caption for the figure -->
+                <!-- Provides additional context about the image -->
+                <!-- NOT a replacement for alt text -->
+                <figcaption>
+                    <div class="caption-title">Alpine Beauty</div>
+                    <div class="caption-description">
+                        Snow-capped peaks rise above the clouds in this stunning alpine landscape.
+                    </div>
+                </figcaption>
+            </figure>
+
+            <!-- IMAGE 5: Another image with caption -->
+            <figure>
+                <img src="https://images.unsplash.com/photo-1469022563149-aa64dbd37dae?w=400&h=300&fit=crop"
+                    alt="Serene forest with tall trees and morning light filtering through canopy" width="400"
+                    height="300">
+                <figcaption>
+                    <div class="caption-title">Forest Serenity</div>
+                    <div class="caption-description">
+                        Morning light creates a peaceful atmosphere in the heart of the forest.
+                    </div>
+                </figcaption>
+            </figure>
+
+            <!-- IMAGE 6: Final image with caption -->
+            <figure>
+                <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=400&h=300&fit=crop"
+                    alt="Dramatic sky with sunset colors reflecting on calm water below" width="400" height="300">
+                <figcaption>
+                    <div class="caption-title">Evening Reflection</div>
+                    <div class="caption-description">
+                        Golden hour light reflects perfectly on the still water, creating a mirror of the sky.
+                    </div>
+                </figcaption>
+            </figure>
+        </div>
+
+        <!-- VIDEO SECTION: Embedded video with controls -->
+        <div class="video-section">
+            <h2>Featured Video</h2>
+            <p>Watch this beautiful nature video showcasing wildlife in their natural habitat.</p>
+
+            <div class="video-container">
+                <!-- VIDEO: HTML5 video element -->
+                <!-- controls: Shows play, pause, volume controls -->
+                <!-- poster: Image shown before video plays (preview thumbnail) -->
+                <!-- width, height: Optional - reserve space for the video -->
+                <video controls
+                    poster="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=450&fit=crop"
+                    width="800" height="450">
+                    <!-- SOURCE: Video file -->
+                    <!-- src: Path to video file -->
+                    <!-- type: MIME type of video (helps browser decide if it can play it) -->
+                    <!-- Use multiple sources for compatibility -->
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-library/sample/BigBuckBunny.mp4"
+                        type="video/mp4">
+
+                    <!-- FALLBACK TEXT: Shown if browser doesn't support HTML5 video -->
+                    <!-- Users with old browsers or no video support will see this message -->
+                    <p>
+                        Your browser does not support the HTML5 video element.
+                        Please upgrade your browser or
+                        <a href="https://commondatastorage.googleapis.com/gtv-videos-library/sample/BigBuckBunny.mp4">
+                            download the video file directly
+                        </a>.
+                    </p>
+                </video>
+            </div>
+
+            <p class="video-description">
+                This video showcases the beauty of nature with high-quality cinematography
+                and immersive sound. Watch in full screen for the best experience.
+            </p>
+        </div>
+    </main>
+
+    <!-- PAGE FOOTER: Copyright and closing information -->
+    <footer>
+        <p>&copy; 2026 Nature Gallery. All rights reserved.</p>
+        <p>Images from Unsplash, a platform for sharing photography.</p>
+    </footer>
+</body>
+
+</html>
